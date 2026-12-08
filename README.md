@@ -2,7 +2,7 @@
 
 Independent, hands-on field notes about what an owner can see after an agent payment is refused or purchase terms change.
 
-**Status:** Field notes v0.1 was approved by Eric Tsang and published on 2026-11-24.
+**Status:** Field notes v0.1 was approved by Eric Tsang and published on 2026-11-24. Revised 2026-12-08 to record the November 25 Catena retest; no other section changed.
 
 ## Read
 
